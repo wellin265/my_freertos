@@ -1,0 +1,99 @@
+# ====== IDE & Editor ======
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ====== CMake Build Output ======
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+*.cmake
+
+# ====== Compiled Object files ======
+*.slo
+*.lo
+*.o
+*.obj
+*.su
+tmp/
+
+# ====== Compiled Libraries ======
+*.so
+*.dylib
+*.lai
+*.la
+*.a
+*.lib
+
+# ====== Executables ======
+*.exe
+*.out
+*.app
+*.elf
+*.axf
+
+# ====== Binary Output ======
+*.bin
+*.hex
+*.S19
+*.map
+*.lst
+*.lnp
+*.htm
+*.dep
+*.d
+*.crf
+*.bak
+*.FLM
+*.iex
+*.plg
+*.sim
+
+# ====== Keil/uVision ======
+*.uvopt
+*.uvgui.*
+*.uvguix.*
+*.TMP
+*.scvd
+JLink*.*
+Output/
+Lst/
+Obj/
+
+# ====== IAR ======
+*.out
+*.sim
+*.log
+*.ld
+settings/
+
+# ====== Eclipse ======
+.cproject
+.project
+.pydevproject
+
+# ====== Python ======
+*.py[cod]
+__pycache__/
+private_settings.py
+
+# ====== Documentation ======
+*.tag
+html/
+debug.txt
+
+# ====== cscope / ctags ======
+cscope.*
+tags
+
+# ====== Misc ======
+keilkill.bat
